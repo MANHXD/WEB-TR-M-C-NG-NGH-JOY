@@ -78,8 +78,8 @@ window.PRODUCTS = [
     ports: ["6 đèn LED", "5 ổ AC 220V", "4 cổng USB", "4 cổng Type C", "1 tẩu sạc ô tô"],
     useFor: ["Sóng sin chuẩn, chạy thiết bị có động cơ", "Dự phòng gia đình, văn phòng", "Công trình, sự kiện ngoài trời"],
     variants: [
-      { code: "3000W-100A", amp: "100A", wh: 2590, mah: 700000, size: "225 x 400 x 265 mm", kg: 20, charge1: "4 tiếng", charge2: null, accessories: "2 sạc, 1 HDSD tiếng Việt", price: 18700000 },
-      { code: "3000W-100A sạc nhanh", amp: "100A", wh: 2590, mah: 700000, size: "225 x 400 x 266 mm", kg: 20, charge1: "5 tiếng", charge2: null, accessories: "2 sạc, 1 HDSD tiếng Việt", price: 20900000, fast: true },
+      { code: "3000W-100A", amp: "100A", wh: 2590, mah: 700000, size: "225 x 400 x 265 mm", kg: 20, charge1: "8 tiếng", charge2: null, accessories: "2 sạc, 1 HDSD tiếng Việt", price: 18700000 },
+      { code: "3000W-100A sạc nhanh", amp: "100A", wh: 2590, mah: 700000, size: "225 x 400 x 266 mm", kg: 20, charge1: "2,5 tiếng", charge2: null, accessories: "2 sạc, 1 HDSD tiếng Việt", price: 20900000, fast: true },
     ],
   },
 ];
