@@ -4,8 +4,8 @@
 window.SHOP = {
   name: "ENERJOY",
   slogan: "Trạm sạc di động, có điện mọi lúc",
-  phone: "0926372001",
-  zalo: "0926372001",           // đang dùng chung số hotline
+  phone: "0708425836",
+  zalo: "0708425836",           // đang dùng chung số hotline
   messenger: "https://m.me/tramcongngheJoyy",   // Messenger của fanpage
   facebook: "https://www.facebook.com/tramcongngheJoyy/",
   gaId: "G-L777L77624",         // mã Google Analytics 4 (dạng G-XXXXXXXXXX). Để trống thì không đo.
